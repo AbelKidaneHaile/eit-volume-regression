@@ -1,6 +1,6 @@
-# EIT Excitation Strategy — Deep Scientific Comparison
+# 3-D EIT Excitation Strategy Comparison for Volume Estimation 
 
-Objective, reproducible comparison of three EIT excitation strategies
+Comparison of three EIT excitation strategies
 (**Adjacent**, **Opposite**, **Squarewave**) across four fairness-controlled
 feature spaces and multiple regressor families.
 
@@ -19,6 +19,11 @@ feature spaces and multiple regressor families.
 │   ├── class_volumes.json      # Inflation-level → volume mapping (cm³)
 │   └── colors.json             # Colour palettes for plots
 │
+├── results/
+│   ├── figures
+│   ├── comparison_report.md
+│   └── master_comparison_all_excitations.csv 
+│
 └── src/
     ├── __init__.py
     ├── config_loader.py        # Loads all JSON configs, exposes typed constants
@@ -30,7 +35,7 @@ feature spaces and multiple regressor families.
     ├── pipeline_builder.py     # make_feature_pipeline()
     ├── separability.py         # LDA separability analysis + 2D scatter
     ├── trainer.py              # train_one_configuration() — core training loop
-    ├── plots.py                # All matplotlib plotting functions
+    ├── plots.py                # plotting functions
     └── experiment_runner.py    # run_single_experiment(), run_deep_cross_comparison()
 ```
 
