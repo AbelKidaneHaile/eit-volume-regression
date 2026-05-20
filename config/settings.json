@@ -1,0 +1,20 @@
+{
+    "random_state": 42,
+    "n_classes": 17,
+    "n_rows_per_class": 400,
+    "test_size": 0.15,
+    "val_size_from_temp": 0.1765,
+    "cv_folds": 5,
+    "n_random_search_iter_tree": 40,
+    "n_random_search_iter_mlp": 20,
+    "permutation_importance_repeats": 10,
+    "top_n_features": 25,
+    "compute_permutation_importance": true,
+    "mlp_max_epochs_default": 600,
+    "mlp_early_stopping_patience_default": 60,
+    "fair_n_features": 32,
+    "pca_components_list": [2, 4, 8, 16, 32],
+    "lda_components_list": [2, 4, 8, 16, 32],
+    "n_random_subset_repeats": 10,
+    "deep_comparison_dir": "Deep_Comparison"
+}

@@ -1,0 +1,17 @@
+{
+    "excitation_colors": {
+        "adjacent":    "#2196F3",
+        "squarewave":  "#FF5722",
+        "opposite":    "#4CAF50"
+    },
+    "feature_space_colors": {
+        "raw_voltage":   "#607D8B",
+        "lda_2d":        "#9C27B0",
+        "lda_4":         "#E91E63",
+        "lda_8":         "#FF9800",
+        "lda_16":        "#009688",
+        "lda_32":        "#795548",
+        "pca_32":        "#3F51B5",
+        "random32_mean": "#F44336"
+    }
+}

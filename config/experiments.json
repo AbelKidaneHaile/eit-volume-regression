@@ -1,0 +1,23 @@
+[
+    {
+        "name": "adjacent",
+        "label": "Adjacent",
+        "dataset_folder": "dataset/adjacent/Experiment_1",
+        "output_dir": "Deep_Comparison/per_excitation/adjacent",
+        "enabled": false
+    },
+    {
+        "name": "squarewave",
+        "label": "Squarewave",
+        "dataset_folder": "dataset/squarewave/Experiment_6",
+        "output_dir": "Deep_Comparison/per_excitation/squarewave",
+        "enabled": true
+    },
+    {
+        "name": "opposite",
+        "label": "Opposite",
+        "dataset_folder": "dataset/opposite/Experiment_1",
+        "output_dir": "Deep_Comparison/per_excitation/opposite",
+        "enabled": true
+    }
+]
