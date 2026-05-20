@@ -1,4 +1,4 @@
-# EIT Excitation Strategy — Deep Scientific Comparison Report
+# EIT Excitation Strategy — Comparison Report
 
 > **Scope of this report:** Analysis of three Electrical Impedance Tomography (EIT) excitation strategies — *Adjacent*, *Squarewave*, and *Opposite* — evaluated under multiple feature-engineering paradigms and machine-learning regressors for continuous lung/balloon volume estimation across 17 discrete calibration levels (0–1335 cm³).
 
@@ -6,21 +6,32 @@
 
 ## Table of Contents
 
-1. [Background & Experimental Setup](#1-background--experimental-setup)
-2. [Dataset Summary](#2-dataset-summary)
-3. [Fairness Framework](#3-fairness-framework)
-4. [LDA Separability Analysis](#4-lda-separability-analysis)
-5. [Section A — Raw Voltage (Best Achievable)](#5-section-a--raw-voltage-best-achievable)
-6. [Section B — LDA-k Fair Comparison](#6-section-b--lda-k-fair-comparison)
-7. [Section C — PCA-32 Fair Model-Dimension Comparison](#7-section-c--pca-32-fair-model-dimension-comparison)
-8. [Section D — Random 32-Channel Feature Budget](#8-section-d--random-32-channel-feature-budget)
-9. [Head-to-Head Best Model Summary](#9-head-to-head-best-model-summary)
-10. [Per-Class Error Analysis](#10-per-class-error-analysis)
-11. [Model Performance Analysis](#11-model-performance-analysis)
-12. [Metric Relevance & Selection](#12-metric-relevance--selection)
-13. [Excitation Strategy Distinguishability](#13-excitation-strategy-distinguishability)
-14. [Key Findings & Conclusions](#14-key-findings--conclusions)
-15. [Limitations & Scope](#15-limitations--scope)
+- [EIT Excitation Strategy — Comparison Report](#eit-excitation-strategy--comparison-report)
+  - [Table of Contents](#table-of-contents)
+  - [1. Background \& Experimental Setup](#1-background--experimental-setup)
+  - [2. Dataset Summary](#2-dataset-summary)
+  - [3. Fairness Framework](#3-fairness-framework)
+  - [4. LDA Separability Analysis](#4-lda-separability-analysis)
+  - [5. Section A — Raw Voltage (Best Achievable)](#5-section-a--raw-voltage-best-achievable)
+  - [6. Section B — LDA-k Fair Comparison](#6-section-b--lda-k-fair-comparison)
+  - [7. Section C — PCA-32 Fair Model-Dimension Comparison](#7-section-c--pca-32-fair-model-dimension-comparison)
+  - [8. Section D — Random 32-Channel Feature Budget](#8-section-d--random-32-channel-feature-budget)
+  - [9. Head-to-Head Best Model Summary](#9-head-to-head-best-model-summary)
+  - [10. Per-Class Error Analysis](#10-per-class-error-analysis)
+  - [11. Model Performance Analysis](#11-model-performance-analysis)
+  - [12. Metric Relevance \& Selection](#12-metric-relevance--selection)
+  - [13. Excitation Strategy Distinguishability](#13-excitation-strategy-distinguishability)
+    - [Distinguishability Summary per Excitation](#distinguishability-summary-per-excitation)
+      - [Adjacent](#adjacent)
+      - [Squarewave](#squarewave)
+      - [Opposite](#opposite)
+  - [14. Key Findings \& Conclusions](#14-key-findings--conclusions)
+    - [14.1 Best Excitation Strategy](#141-best-excitation-strategy)
+    - [14.2 Best Model](#142-best-model)
+    - [14.3 Most Important Metrics](#143-most-important-metrics)
+    - [14.4 Best Excitation Strategy for Distinguishability](#144-best-excitation-strategy-for-distinguishability)
+    - [14.5 Feature Representation Recommendation](#145-feature-representation-recommendation)
+  - [15. Limitations \& Scope](#15-limitations--scope)
 
 ---
 
